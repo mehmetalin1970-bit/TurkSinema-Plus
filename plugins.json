@@ -1128,27 +1128,6 @@
     "hash": "db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799"
   },
   {
-    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/GreatDrama.cs3",
-    "status": 1,
-    "version": 3,
-    "name": "GreatDrama",
-    "internalName": "GreatDrama",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "greatDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 111870,
-    "repositoryUrl": "https://github.com/mehmetalin1970-bit/TurkSinema-Plus",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/b18f1c5dcd467bf7753d.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-a6094f4b6903bbe31cd62bbfb106a2651793c47ad9a62aa0b66254b681a60b01"
-  },
-  {
     "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/HDFilmCehennemi.cs3",
     "status": 3,
     "version": 10,
@@ -1263,27 +1242,6 @@
     "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/67e74a20c86eb90cb20e.png",
     "apiVersion": 1,
     "fileHash": "sha256-448c6c4044a4932aeceaeea6826951c6bb215ada7e2bdb0b60dc724161984345"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/HiDrama.cs3",
-    "status": 1,
-    "version": 4,
-    "name": "HiDrama",
-    "internalName": "HiDrama",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "hiDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 116915,
-    "repositoryUrl": "https://github.com/mehmetalin1970-bit/TurkSinema-Plus",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/fbdd651e59eb0fa429fa.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-39f9502880a6eb29bb55dd8cd39a1975009434fe0fd2eb0c09947cf4ea14bb48"
   },
   {
     "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/HintFilmIzle.cs3",
@@ -1766,27 +1724,6 @@
     "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/3b79bc040cc4facfcbef.png",
     "apiVersion": 1,
     "fileHash": "sha256-6bbc49474e7499b7eac1f89883b714dd581ba55bcc1f20e22a3bc6a2dbbd09dc"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/OiDrama.cs3",
-    "status": 1,
-    "version": 2,
-    "name": "OiDrama",
-    "internalName": "OiDrama",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "oiDRAMA · Popüler dikey kısa drama ve trend dizi akışları.",
-    "fileSize": 116998,
-    "repositoryUrl": "https://github.com/mehmetalin1970-bit/TurkSinema-Plus",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/b1504a43a0180f18ddcd.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-6c616d21de2a1f8e4b4a4c1a7c24fcad5ce780e0809e5d54878d2d76ee795258"
   },
   {
     "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/OnePaceTR.cs3",
@@ -2452,27 +2389,6 @@
     "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/4a51f8c809b3c696e035.png",
     "apiVersion": 1,
     "fileHash": "sha256-5b0d766add191f9600cca0d348b3702583ff1d0b4ff09cc6cd476a872a6a28a0"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/WioShort.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "WioShort",
-    "internalName": "WioShort",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "WioShort · Dikey kısa dizi ve mini drama Türkçe dublaj/altyazılı akışları.",
-    "fileSize": 117570,
-    "repositoryUrl": "https://github.com/mehmetalin1970-bit/TurkSinema-Plus",
-    "language": "tr",
-    "tvTypes": [
-      "AsianDrama",
-      "TvSeries"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/39fb4cfdd3f1e03dc681.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-83734ae25c622b8abe09773ba562bb6804c216b71aabfa27d0e19065e8c0b702"
   },
   {
     "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/WioSpor.cs3",
