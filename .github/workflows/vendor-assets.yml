@@ -18,11 +18,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Vendor icons and audit packages
+      - name: Vendor external plugin icons
         run: |
           python -m pip install --quiet pillow
           python <<'PY'
-          import hashlib, io, json, re, urllib.request, zipfile
+          import hashlib, io, json, re, urllib.request
           from pathlib import Path
           from PIL import Image, ImageDraw
 
@@ -33,7 +33,6 @@ jobs:
           icon_dir.mkdir(parents=True, exist_ok=True)
           base = 'https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/'
           cache = {}
-          failures = []
 
           def placeholder(label, path):
               image = Image.new('RGBA', (256, 256), (45, 55, 72, 255))
@@ -44,7 +43,7 @@ jobs:
 
           for plugin in plugins:
               source = plugin.get('iconUrl')
-              if not source:
+              if not source or source.startswith(base):
                   continue
               if source not in cache:
                   digest = hashlib.sha256(source.encode()).hexdigest()[:20]
@@ -58,56 +57,19 @@ jobs:
                       image = Image.open(io.BytesIO(raw))
                       image.seek(0)
                       image.convert('RGBA').save(target, format='PNG', optimize=True)
-                  except Exception as exc:
-                      failures.append({'plugin':plugin.get('internalName', plugin.get('name','?')), 'url':source, 'error':str(exc)})
+                  except Exception:
                       placeholder(plugin.get('name','?'), target)
                   cache[source] = 'assets/icons/' + target.name
               plugin['iconUrl'] = base + cache[source]
 
           manifest_path.write_text(json.dumps(plugins, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-
-          findings = []
-          for package in sorted((root / 'packages').glob('*.cs3')):
-              blobs = [package.read_bytes()]
-              try:
-                  with zipfile.ZipFile(io.BytesIO(blobs[0])) as archive:
-                      for item in archive.infolist():
-                          if not item.is_dir() and item.file_size <= 16 * 1024 * 1024:
-                              try:
-                                  blobs.append(archive.read(item.filename))
-                              except Exception:
-                                  pass
-              except zipfile.BadZipFile:
-                  pass
-              content_text = b'\n'.join(blobs).decode('utf-8', errors='ignore')
-              matches = sorted(set(re.findall(r'https?://[^\s\"\'<>]+', content_text, flags=re.I)))
-              upstream = [u for u in matches if re.search(r'Wiojelt|TurkSinema', u, flags=re.I)]
-              if upstream:
-                  findings.append({'package':package.name, 'urls':upstream[:30]})
-
-          lines = [
-              '# Dependency audit', '',
-              'Generated automatically by the repository asset-vendor workflow.', '',
-              f'- Plugins in manifest: {len(plugins)}',
-              f'- Unique icon sources vendored: {len(cache)}',
-              f'- Icon download/conversion failures (replaced with local placeholder PNG): {len(failures)}',
-              f'- Compiled packages containing detectable upstream repository URLs: {len(findings)}',
-              '', '## Icon fallbacks'
-          ]
-          lines += [f"- {x['plugin']}: {x['url']} ({x['error']})" for x in failures] or ['- None']
-          lines += ['', '## Upstream references found inside compiled packages']
-          for item in findings:
-              lines.append(f"- **{item['package']}**")
-              lines += [f'  - {url}' for url in item['urls']]
-          lines += ['', 'Note: binary scanning detects only readable strings; obfuscated or dynamically constructed URLs may not be detectable. Provider website URLs are intentionally retained because they are the content sources used by plugins.']
-          (root / 'DEPENDENCY_AUDIT.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
           PY
       - name: Commit vendored assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add plugins.json assets/icons DEPENDENCY_AUDIT.md
+          git add plugins.json assets/icons
           if ! git diff --cached --quiet; then
-            git commit -m "Vendor plugin icons and audit upstream dependencies"
+            git commit -m "Vendor external plugin icons"
             git push
           fi
