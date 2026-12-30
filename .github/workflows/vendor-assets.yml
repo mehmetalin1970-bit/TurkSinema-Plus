@@ -1,0 +1,117 @@
+name: Vendor repository assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-assets.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  vendor-assets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Vendor icons and audit packages
+        run: |
+          python -m pip install --quiet pillow
+          python <<'PY'
+          import hashlib, io, json, re, urllib.request, zipfile
+          from pathlib import Path
+          from PIL import Image, ImageDraw
+
+          root = Path('.')
+          manifest_path = root / 'plugins.json'
+          plugins = json.loads(manifest_path.read_text(encoding='utf-8'))
+          icon_dir = root / 'assets' / 'icons'
+          icon_dir.mkdir(parents=True, exist_ok=True)
+          base = 'https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/'
+          cache = {}
+          failures = []
+
+          def placeholder(label, path):
+              image = Image.new('RGBA', (256, 256), (45, 55, 72, 255))
+              draw = ImageDraw.Draw(image)
+              initials = ''.join(part[0] for part in re.split(r'[^A-Za-z0-9]+', label) if part)[:3].upper() or '?'
+              draw.text((128, 128), initials, fill=(255,255,255,255), anchor='mm')
+              image.save(path, format='PNG')
+
+          for plugin in plugins:
+              source = plugin.get('iconUrl')
+              if not source:
+                  continue
+              if source not in cache:
+                  digest = hashlib.sha256(source.encode()).hexdigest()[:20]
+                  target = icon_dir / f'{digest}.png'
+                  try:
+                      request = urllib.request.Request(source, headers={'User-Agent':'TurkSinema-Plus asset vendor/1.0'})
+                      with urllib.request.urlopen(request, timeout=25) as response:
+                          raw = response.read(8 * 1024 * 1024 + 1)
+                      if len(raw) > 8 * 1024 * 1024:
+                          raise ValueError('image exceeds 8 MiB')
+                      image = Image.open(io.BytesIO(raw))
+                      image.seek(0)
+                      image.convert('RGBA').save(target, format='PNG', optimize=True)
+                  except Exception as exc:
+                      failures.append({'plugin':plugin.get('internalName', plugin.get('name','?')), 'url':source, 'error':str(exc)})
+                      placeholder(plugin.get('name','?'), target)
+                  cache[source] = 'assets/icons/' + target.name
+              plugin['iconUrl'] = base + cache[source]
+
+          manifest_path.write_text(json.dumps(plugins, ensure_ascii=False, indent=2) + '\\n', encoding='utf-8')
+
+          # Inspect compiled plugin archives for hard-coded references to the upstream repository.
+          findings = []
+          for package in sorted((root / 'packages').glob('*.cs3')):
+              blobs = []
+              raw = package.read_bytes()
+              blobs.append(raw)
+              try:
+                  with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+                      for item in archive.infolist():
+                          if not item.is_dir() and item.file_size <= 16 * 1024 * 1024:
+                              try: blobs.append(archive.read(item.filename))
+                              except Exception: pass
+              except zipfile.BadZipFile:
+                  pass
+              text = b'\\n'.join(blobs).decode('utf-8', errors='ignore')
+              matches = sorted(set(re.findall(r'https?://[^\\s\\\"\'<>]+', text, flags=re.I)))
+              upstream = [u for u in matches if re.search(r'Wiojelt|TurkSinema', u, flags=re.I)]
+              if upstream:
+                  findings.append({'package':package.name, 'urls':upstream[:30]})
+
+          lines = [
+              '# Dependency audit',
+              '',
+              'Generated automatically by the repository asset-vendor workflow.',
+              '',
+              f'- Plugins in manifest: {len(plugins)}',
+              f'- Unique icon sources vendored: {len(cache)}',
+              f'- Icon download/conversion failures (replaced with local placeholder PNG): {len(failures)}',
+              f'- Compiled packages containing detectable upstream repository URLs: {len(findings)}',
+              '',
+              '## Icon fallbacks',
+          ]
+          lines += [f"- {x['plugin']}: {x['url']} ({x['error']})" for x in failures] or ['- None']
+          lines += ['', '## Upstream references found inside compiled packages']
+          for item in findings:
+              lines.append(f"- **{item['package']}**")
+              lines += [f'  - {url}' for url in item['urls']]
+          lines += ['', 'Note: binary scanning detects only readable strings; obfuscated or dynamically constructed URLs may not be detectable. Provider website URLs are intentionally retained because they are the content sources used by plugins.']
+          (root / 'DEPENDENCY_AUDIT.md').write_text('\\n'.join(lines) + '\\n', encoding='utf-8')
+          PY
+      - name: Commit vendored assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins.json assets/icons DEPENDENCY_AUDIT.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Vendor plugin icons and audit upstream dependencies"
+            git push
+          fi
