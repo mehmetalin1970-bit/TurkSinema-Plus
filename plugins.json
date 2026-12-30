@@ -16,7 +16,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/ailetv.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/dd08f530ec0e76298863.png",
     "apiVersion": 1,
     "fileHash": "sha256-a1343043abbe0e5ea358965c0605ef33cd433bb9ee3c534f8dbf6947e9b6f283"
   },
@@ -39,7 +39,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/AltiYuzAltmisAltiFilmIzle.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/30b33203fd424a1f996b.png",
     "apiVersion": 1,
     "fileHash": "sha256-a414e36c4634e90b9d8aabd717267e8cdd83b4bfb0399ae9fd823170b514dd9f"
   },
@@ -61,7 +61,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://aniarsiv.com/favicon.ico",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/2c5d0de6ed9bdde93133.png",
     "apiVersion": 1,
     "fileHash": "sha256-61ee5a97c0f4284dde125323050cbce9a25b9a4948c20ab92b1feb947fa9d369"
   },
@@ -83,7 +83,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://anizm.com.tr/images/logo_128x128.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/72d5ce4995d3bbb3e30e.png",
     "apiVersion": 1,
     "fileHash": "sha256-27ff4d4a99176ca7beabc613566e809b0681d7f6b4b8306efbd3450f9591c55d"
   },
@@ -104,7 +104,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/arcanadrama.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/29efa2a9e8cf585c86f0.png",
     "apiVersion": 1,
     "fileHash": "sha256-3dc7cbe56a0c4907ccd352a788bcf0a45c0198e32086ea89861634713ce99330"
   },
@@ -125,7 +125,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/asidbDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/7f7c055dd7f7ce2ffe07.png",
     "apiVersion": 1,
     "fileHash": "sha256-3c0434ecd98218a7e97c267e71d1b4e28c9f0e6acc2b30a48b3e9b16c1d266b3"
   },
@@ -148,7 +148,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=belgeselx.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/2d5ab419099dc761073f.png",
     "apiVersion": 1,
     "fileHash": "sha256-6f94e81eafdc4ee0ed9b5212e8c1134143dd11aa8be0df506b717073d7c3e8bf"
   },
@@ -169,7 +169,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://bingebang.st/icon-512.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/c4e129daae9ac94adacb.png",
     "apiVersion": 1,
     "fileHash": "sha256-aecd055fdfe21f77d1fe7ed67273fc78d38ace4e051c026ab508681ffd4f0a2b"
   },
@@ -189,7 +189,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/catcast.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/862bb2d5cb7cadfaf84f.png",
     "apiVersion": 1,
     "fileHash": "sha256-402ec976101d70a8c89f9e0bd2407e99342ad3da18590675ce2202480d965253"
   },
@@ -211,7 +211,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://cinecat.eu/android-chrome-192x192.png?v=3",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/cd006d00e01b59e32c20.png",
     "apiVersion": 1,
     "fileHash": "sha256-3b4fbc04573ed411799d1602d8bed7837a6c04b96341b9e1c6c34133f2657ca2"
   },
@@ -234,7 +234,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=simkl.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/cafff4a281502147b67c.png",
     "apiVersion": 1,
     "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c"
   },
@@ -255,7 +255,7 @@
       "Cartoon",
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgidizi.net&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/7c4bb4224e63a53171de.png",
     "apiVersion": 1,
     "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
   },
@@ -277,7 +277,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/ddde4efe5b56b9b409fc.png",
     "apiVersion": 1,
     "fileHash": "sha256-6a99b92fa2e08f9ca51116dbe0a0491794a3c20d9faf4959028ceb795cff9e1d"
   },
@@ -299,7 +299,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilm.tv&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/f34456a1b564b6e1c2b8.png",
     "apiVersion": 1,
     "fileHash": "sha256-975d43e40715019f3c83cff247d5b9873d52cfffe634818cdae530364d91cf49"
   },
@@ -322,7 +322,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgimax.online&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/f62798d2386daf1c0fbd.png",
     "apiVersion": 1,
     "fileHash": "sha256-50a1a08fe9e20915bb08d9c8d36b4348f37a8b9e8e682d819e9c7fb5befa1a9f"
   },
@@ -344,7 +344,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgiportal.net&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/8d344c00a54a10a58b7f.png",
     "apiVersion": 1,
     "fileHash": "sha256-fcefb77f15800dbe3914241ab657ff7d852b5a0ccaab1b6eceece3538ac2d06e"
   },
@@ -366,7 +366,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=cizgi.site&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/340825ad61265efa77ba.png",
     "apiVersion": 1,
     "fileHash": "sha256-91efbd9fb4d8509e3a6aec58aef487624f942af99dc8fabb48f3d77b47aa9628"
   },
@@ -388,7 +388,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://cizgivedizi.net/Logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/a76136dd677321666544.png",
     "apiVersion": 1,
     "fileHash": "sha256-2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef"
   },
@@ -411,7 +411,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/ClipBox.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/af2c3acf9338311d765f.png",
     "apiVersion": 1,
     "fileHash": "sha256-4c9aeeb4e4639ed7f6ca69892fd413f9e29b1604b827cd6081fee32b8babea38"
   },
@@ -434,7 +434,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/ca27ce8adec36654efd8.png",
     "apiVersion": 1,
     "fileHash": "sha256-040e14fd44bc63953b758c4a0ac548df80122073b632506638f7226e07d5e769"
   },
@@ -457,7 +457,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/ca27ce8adec36654efd8.png",
     "apiVersion": 1,
     "fileHash": "sha256-e2fc1fadfb5a5b3fc7b792cbf839950ece19980e3f5ea2985fc52ff7d5ee99eb"
   },
@@ -480,7 +480,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/CNCVerse.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/ca27ce8adec36654efd8.png",
     "apiVersion": 1,
     "fileHash": "sha256-df69cc7d53c6f25375ee3ab3e09e49ff23f17caf232f7aecddb36928c6043099"
   },
@@ -503,7 +503,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/ebb07be1d53594d0bded.png",
     "apiVersion": 1,
     "fileHash": "sha256-7e5ae25f4cb18f0a9f80804b8950a7cb490c45d4039111748a32e68d568b3ea3"
   },
@@ -526,7 +526,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.ddizi.tel&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/ebb07be1d53594d0bded.png",
     "apiVersion": 1,
     "fileHash": "sha256-add4afab495d90552457e036778158838273b0bf28ee3b789392bc2653c62ae8"
   },
@@ -549,7 +549,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/21d35d5f6e32132db69c.png",
     "apiVersion": 1,
     "fileHash": "sha256-1d9e3fd4f293fc3eb092e087227e46dcbff67d6791cbd8e48314b3ff0375dff2"
   },
@@ -572,7 +572,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizibol.org&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/3b7f04102b4d0db848f1.png",
     "apiVersion": 1,
     "fileHash": "sha256-1281abc31a1c0224a1aeea94a71db5d9b7f466d6c0e0b41e54dbc15a6a551a6f"
   },
@@ -595,7 +595,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.dizibox.live&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/034f880380b8615cfd39.png",
     "apiVersion": 1,
     "fileHash": "sha256-ee586020947ae3d2869b9915b9212023d2e755fd0ce11cc01725cf8decd03c70"
   },
@@ -618,7 +618,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziFilmIzle.jpg",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/2ffefea399cb7ef902ac.png",
     "apiVersion": 1,
     "fileHash": "sha256-a60a025d693fbe0c718dbd72c0a0bcdeecc7235ed686d0bfa3f77af172cfb493"
   },
@@ -641,7 +641,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/3b93dc4dbc2f1e3674f9.png",
     "apiVersion": 1,
     "fileHash": "sha256-bdf3ebd59f1db07f21c4c916bc82420ddfcd2eef6a3a102c3d75c4d7ccc5bc03"
   },
@@ -664,7 +664,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziMom.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/c039ba41205ff5939a47.png",
     "apiVersion": 1,
     "fileHash": "sha256-e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f",
     "hash": "e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f"
@@ -688,7 +688,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/95c1140a62819714aa5d.png",
     "apiVersion": 1,
     "fileHash": "sha256-fca3acf6b07b9933aa3b0575a46c2dec8d805f29e6df35e5d69dda2a19144305"
   },
@@ -711,7 +711,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziPal.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/9527f0f396e04315e04b.png",
     "apiVersion": 1,
     "fileHash": "sha256-355b9580b0106544f117a284b1204bbe76f977bb9662238b7c4c9669a35d3cdf"
   },
@@ -734,7 +734,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=dizirella.net&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/4ccc79d5ce90e240c754.png",
     "apiVersion": 1,
     "fileHash": "sha256-b0556c1a50d277c5b1b8708f36b89f5d6f181c6b81f842fc4799fea4460866ec"
   },
@@ -755,7 +755,7 @@
       "Anime",
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=diziwatch.app&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/522030ef491e0e807ad9.png",
     "apiVersion": 1,
     "fileHash": "sha256-0bab56ffb74b70815f32a1570b4b375f0b8d7ecde3e986e9923fad10f85f61c4"
   },
@@ -778,7 +778,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.diziyou.one&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/b07dc3ac62cb249f9952.png",
     "apiVersion": 1,
     "fileHash": "sha256-cae5d8b46f89574196ae2c89f11d557be6cb7c88fe15248a3ae4c06c692c8ba5"
   },
@@ -800,7 +800,7 @@
       "TvSeries",
       "Live"
     ],
-    "iconUrl": "https://img-dmax.mncdn.com/dmaxcomtr_logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/0e67c4e62e6420295645.png",
     "apiVersion": 1,
     "fileHash": "sha256-416225bc23bb3197aca50c3ef499bc62d2c3ec41b3eae11f301a392cf6c460f1"
   },
@@ -821,7 +821,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dmaxDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/38547b43d02d82a760cf.png",
     "apiVersion": 1,
     "fileHash": "sha256-37185b1a6232bde5bac244f65a543f2a75e065cd7fd691afd90d5540e8cace3b"
   },
@@ -842,7 +842,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/donkey.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/975d5f996763b837766c.png",
     "apiVersion": 1,
     "fileHash": "sha256-bac4b1428572916d3b30723cd449862a56ac4f4dcfcf5591829ab5a173aef293"
   },
@@ -863,7 +863,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dboxDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/54a49e6f887a04a69b67.png",
     "apiVersion": 1,
     "fileHash": "sha256-5707bc5e125d31f8819642c3057bf646643ca180021ade490c0ed72a90dec5d8"
   },
@@ -884,7 +884,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/dramadunyam.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/63ac30c9026a3850a622.png",
     "apiVersion": 1,
     "fileHash": "sha256-889ef6eec45d14b59a8e75bd40b218a475812683aebc2e0381e754fd390a0f61"
   },
@@ -905,7 +905,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/providers/DramaFlix.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/a5c46bd3ec6947daddcc.png",
     "apiVersion": 1,
     "fileHash": "sha256-66f356a24928b5acbe9cafe19c0f19604a00b1de692a0a92d75b8e3c1aae969a"
   },
@@ -926,7 +926,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/dramavakti.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/b4cdbb7df34421d8aa8b.png",
     "apiVersion": 1,
     "fileHash": "sha256-9d928db32384ef587a686eb9bef2c0d5df6b7afb38489ce4d44c76f6dcd375ec"
   },
@@ -947,7 +947,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/eloDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/a007bcaf1356aae52088.png",
     "apiVersion": 1,
     "fileHash": "sha256-8d5cc6701d44985192ecec8b3a9b513a9f91043b7f5c3844ec7c705e8fc07871"
   },
@@ -970,7 +970,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmizzle.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/c401589de9c4f54e100e.png",
     "apiVersion": 1,
     "fileHash": "sha256-dcb1493634acbe862a242a31418940ccc00fac5833ae9a28d7ccda30c5a5504f"
   },
@@ -993,7 +993,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.co&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/33a52a7159007b1297c2.png",
     "apiVersion": 1,
     "fileHash": "sha256-25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d",
     "hash": "25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d"
@@ -1017,7 +1017,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/FilmModu.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/8ceb41efcf63867479ca.png",
     "apiVersion": 1,
     "fileHash": "sha256-78c126c7fb5b34034da5fa5ac87dff3c424d156e71816314c40ffebc83b2422a"
   },
@@ -1055,7 +1055,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/d46cc1437233ec2826af.png",
     "apiVersion": 1,
     "fileHash": "sha256-5d783e230ec769bb98114dbdb608dc3e2fcb34cc90a972fe1364f2e09473a600"
   },
@@ -1076,7 +1076,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/c16f7c5ead14d61ed777.png",
     "apiVersion": 1,
     "fileHash": "sha256-4964370397db14b23b1f77aeade2acf7451d71f1c52573bce5015fa18b267a59"
   },
@@ -1099,7 +1099,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilm.us&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/2da27807aee462c7e07a.png",
     "apiVersion": 1,
     "fileHash": "sha256-024cbf262288fecd887d4b8f7ee4c6f24c3f1be0c79c3d15aada366ec2b3a6b6"
   },
@@ -1122,7 +1122,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.now&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/54c7a00ed16ac4f8d69e.png",
     "apiVersion": 1,
     "fileHash": "sha256-db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799",
     "hash": "db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799"
@@ -1144,7 +1144,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/greatDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/b18f1c5dcd467bf7753d.png",
     "apiVersion": 1,
     "fileHash": "sha256-a6094f4b6903bbe31cd62bbfb106a2651793c47ad9a62aa0b66254b681a60b01"
   },
@@ -1167,7 +1167,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi.nl&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/7b14eb802fd0d5ab5b31.png",
     "apiVersion": 1,
     "fileHash": "sha256-09c5bc1e645a3783e6073e8af83748d94fb8e3428c3df4f5c2bd997c31f6ba1c",
     "hash": "sha256-09c5bc1e645a3783e6073e8af83748d94fb8e3428c3df4f5c2bd997c31f6ba1c"
@@ -1191,7 +1191,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmdelisi.one&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/12767272644881b9faf4.png",
     "apiVersion": 1,
     "fileHash": "sha256-937ba0a028f3946479c9bab7648e534f20c932d0e2e451e09fed473f250bcb67"
   },
@@ -1214,7 +1214,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmizle.best&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/2cd4fd42c91484496a4b.png",
     "apiVersion": 1,
     "fileHash": "sha256-3673ff2003f45e1028adaf91cc7bd839bb875e5896b52e388827d753722d05c7"
   },
@@ -1237,7 +1237,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.ink&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/74162a5d4a9ea76a6f2e.png",
     "apiVersion": 1,
     "fileHash": "sha256-b24c5fe8b23fd83357d76b96c8f6f1756fee1b39bff3e4aef7bb770386fcbb31"
   },
@@ -1260,7 +1260,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmizle.vip&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/67e74a20c86eb90cb20e.png",
     "apiVersion": 1,
     "fileHash": "sha256-448c6c4044a4932aeceaeea6826951c6bb215ada7e2bdb0b60dc724161984345"
   },
@@ -1281,7 +1281,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/hiDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/fbdd651e59eb0fa429fa.png",
     "apiVersion": 1,
     "fileHash": "sha256-39f9502880a6eb29bb55dd8cd39a1975009434fe0fd2eb0c09947cf4ea14bb48"
   },
@@ -1303,7 +1303,7 @@
       "TvSeries",
       "AsianDrama"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/hintfilmizle_icon.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/628c8623edbf475faf3f.png",
     "apiVersion": 1,
     "fileHash": "sha256-8441f077a02b6645ad66dad2d5e4f78d97399b8c2bb72e81228ce3dccc39dfa2"
   },
@@ -1325,7 +1325,7 @@
       "TvSeries",
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/inatbox.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/45e9aa6ba640626f7ce4.png",
     "apiVersion": 1,
     "fileHash": "sha256-0ac9c975d4c5f9c03e16fe1cad681aebb8c299ea2c165b9780f7be6286386550"
   },
@@ -1347,7 +1347,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=izleoyna.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/7779ccb922bcec229d9d.png",
     "apiVersion": 1,
     "fileHash": "sha256-aaea1ad40d359bd4c378e77325f9993b4ccf7791f553842fa4738815d77ae812"
   },
@@ -1370,7 +1370,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.app&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/f130d07c764f29ec3b08.png",
     "apiVersion": 1,
     "fileHash": "sha256-fa3bea3d14367f05931da68afb2d021a3f5ecdb2482a23536945802a9e189988",
     "hash": "sha256-fa3bea3d14367f05931da68afb2d021a3f5ecdb2482a23536945802a9e189988"
@@ -1393,7 +1393,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/konflix.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/4ca2dc589094440cae52.png",
     "apiVersion": 1,
     "fileHash": "sha256-eddac42738c8a1be6adb22fd42ed13d21b9aa8dcd2944f40d3fae85745591434"
   },
@@ -1416,7 +1416,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=kultfilmler.net&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/bf826aa263ba4c3d76bf.png",
     "apiVersion": 1,
     "fileHash": "sha256-27a9b2aa72436f29b5cbf39fc74e99b1554284de95fd639ae84cf27c0758f142"
   },
@@ -1439,7 +1439,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=liderfilmizle.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/a7b5e75213342ad20f6d.png",
     "apiVersion": 1,
     "fileHash": "sha256-87cf678699a0f6563bc5cd3f8365165f6670c15f279471f5c1ac0d9f10dc69f4"
   },
@@ -1460,7 +1460,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/lightflix.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/74fa835b19bc612fa360.png",
     "apiVersion": 1,
     "fileHash": "sha256-7b5c9337953abf5f2e78263734e34361ebb6bbb988337c650c0a7a2849a4e9ab"
   },
@@ -1481,7 +1481,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/loveDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/215c82fdbb9120626b26.png",
     "apiVersion": 1,
     "fileHash": "sha256-085230c2a66e78626a9bc072a807c3324e30ca9546134322f558e591f26a11b2"
   },
@@ -1503,7 +1503,7 @@
       "TvSeries",
       "Anime"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/logos/mapple.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/6de918da1185eaf1903d.png",
     "apiVersion": 1,
     "fileHash": "sha256-c187063fd79a5ba32b8dbf48d5edfbb2f622b25bfc0f5140f1f0fd249763470d"
   },
@@ -1524,7 +1524,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/mcDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/4cdef6b02320cdbf36ea.png",
     "apiVersion": 1,
     "fileHash": "sha256-5b693e6497b99690a91686850d911cce7169168f96d66904253a09da92c12222"
   },
@@ -1560,7 +1560,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/minidiziizle.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/a4ccd4f74fe1367b8cac.png",
     "apiVersion": 1,
     "fileHash": "sha256-4ef98c7136cd1bdc8cf399e03bd489d4dcf592623f592045b4d828ed912aa280"
   },
@@ -1582,7 +1582,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=minikacocuk.com.tr&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/72b3432387f637a8605a.png",
     "apiVersion": 1,
     "fileHash": "sha256-77887ed54826c5ea2884f8a8d97cf795a12e4a7b323a48775adf005642ad8265"
   },
@@ -1604,7 +1604,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=minikago.com.tr&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/d13cbc7317f702556ef7.png",
     "apiVersion": 1,
     "fileHash": "sha256-323e62060ba00cf796c9011491c24fe86175a2167cfdf498521e7367cfea0996"
   },
@@ -1655,7 +1655,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/mtDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/e47c799f61fced6c2b4b.png",
     "apiVersion": 1,
     "fileHash": "sha256-a7e24bd6976f0b2cbef85e7d83a0959e8b81fd9cc3f581ac08de905f09cfb108"
   },
@@ -1676,7 +1676,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/musedrama.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/c09160a2542f712e1671.png",
     "apiVersion": 1,
     "fileHash": "sha256-2c42e03509c3318019ff0f951289aa2e4b8a22a5ba974f419ea9951f56fde1fc"
   },
@@ -1697,7 +1697,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/mydrama.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/0e7fd5ea0cbfb1d080c5.png",
     "apiVersion": 1,
     "fileHash": "sha256-70ef5fd28610eb3168b680937bdc88fee07fe2f4457b1e0ca5235d5379fc85a3"
   },
@@ -1720,7 +1720,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=netfilmizle.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/66bdf8c227ed097ba305.png",
     "apiVersion": 1,
     "fileHash": "sha256-a53fe1cd5f1a91d855cf57f3f86ce94b8ae33d2b1b4e94c70aafb9b5166ad0f7"
   },
@@ -1743,7 +1743,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/nettv.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/9c60c288d9f7275ffbc8.png",
     "apiVersion": 1,
     "fileHash": "sha256-d5c63bcf58b0ff575002405fc63ec51a9ae5f6c240e9c814902c6eae90e2e770"
   },
@@ -1763,7 +1763,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/newtvlive.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/3b79bc040cc4facfcbef.png",
     "apiVersion": 1,
     "fileHash": "sha256-6bbc49474e7499b7eac1f89883b714dd581ba55bcc1f20e22a3bc6a2dbbd09dc"
   },
@@ -1784,7 +1784,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/oiDRAMA.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/b1504a43a0180f18ddcd.png",
     "apiVersion": 1,
     "fileHash": "sha256-6c616d21de2a1f8e4b4a4c1a7c24fcad5ce780e0809e5d54878d2d76ee795258"
   },
@@ -1805,7 +1805,7 @@
       "Anime",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/onepacetr.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/c4020a7eb9406aed22e9.png",
     "apiVersion": 1,
     "fileHash": "sha256-0600b9511aa2c605f5f64d033939c70a37f2f186477ac10db8b231f41bb18ec2"
   },
@@ -1827,7 +1827,7 @@
       "AnimeMovie",
       "Documentary"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/4f63b3dffba42611e8ec.png",
     "apiVersion": 1,
     "fileHash": "sha256-ea899d0a65a5f0ae5df2f6a1d7a3bdd8d09fc3dec9c7145fca0dfe78cec89806"
   },
@@ -1850,7 +1850,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=rarefilmm.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/2d5508abd3534ebac558.png",
     "apiVersion": 1,
     "fileHash": "sha256-164d52bbfcd15eff6d7ada84a752274dccab4e58f175623c35836bdd56048e25"
   },
@@ -1872,7 +1872,7 @@
       "TvSeries",
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/assets/rectv.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/977713fbdeb79b0dd4dd.png",
     "apiVersion": 1,
     "fileHash": "sha256-25dffa28d08afd8eef06ab8cb7a50f93b4338b75bde6eb1b9be6bf9959466ae6"
   },
@@ -1893,7 +1893,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/3267b2013cb60d64d9a9.png",
     "apiVersion": 1,
     "fileHash": "sha256-469ebf6b1ec9469fc3aa9b748afcf3f6bfaeaa9147911466d85231ccb3b78989"
   },
@@ -1916,7 +1916,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.setfilmizle.ltd&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/04ff80aee85f242497aa.png",
     "apiVersion": 1,
     "fileHash": "sha256-0eb6e5bd3f11ce20cd861be7ad1ca9a6c6eb05a92d7471116bebde0443510a76"
   },
@@ -1937,7 +1937,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/7reels.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/af64024f7108964417a4.png",
     "apiVersion": 1,
     "fileHash": "sha256-28149d54b73d03ad9e48f84dd18a0d6cc413e1609431702f1d2df36b22c42b52"
   },
@@ -1960,7 +1960,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sezonlukdizi.cc&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/2a941059ce3ecb8d55de.png",
     "apiVersion": 1,
     "fileHash": "sha256-00628268938cc1a12e4ac791d5a79dc6a7070ff517949b0445c882b2fc0a0c1d"
   },
@@ -1981,7 +1981,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortizle.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/257cde12ccfa60e90304.png",
     "apiVersion": 1,
     "fileHash": "sha256-c6ca941a936abd4393a22bcdcdd41754ee7fc65f52263fa192a200e8ff5d9177"
   },
@@ -2017,7 +2017,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/shortswave.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/a7988f27d28796dd5626.png",
     "apiVersion": 1,
     "fileHash": "sha256-0436ad114d068c60629576f5750b84259a0cc8c5e0464b57f2e0104f39fad76f"
   },
@@ -2055,7 +2055,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/e33e1a3da2e277d8e138.png",
     "apiVersion": 1,
     "fileHash": "sha256-ade67c1f7fc7c4bab6e38d368bee457f16fc7fd69331fb39b472bd81c4de4826"
   },
@@ -2078,7 +2078,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/e33e1a3da2e277d8e138.png",
     "apiVersion": 1,
     "fileHash": "sha256-06c27c9adea1165686d24aa58e5b198f4e6dd144d9ecd635371cf323f35b519a"
   },
@@ -2101,7 +2101,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=sinemakolik.com&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/ddc41efa62d5624f1fe5.png",
     "apiVersion": 1,
     "fileHash": "sha256-38b3bd3284baaee2fd5d090a660145123efe990c0a6a5a88c05ca1682e11b15e"
   },
@@ -2124,7 +2124,7 @@
       "Anime",
       "Cartoon"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/sinematv.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/bfb635be20f68f2561fa.png",
     "apiVersion": 1,
     "fileHash": "sha256-5a315919b5d8996e811d6a0c9a2eb61821d5b44b97875374f99de2e33391bbaf"
   },
@@ -2146,7 +2146,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/sports.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/1a4d93b4081a47bbbb31.png",
     "apiVersion": 1,
     "fileHash": "sha256-917fec572c32daf5ac0b94b1f2fda9e5a4bb8ea56efcf905846afcc57cd79762"
   },
@@ -2167,7 +2167,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/stardusttv.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/6edeaa8e8c630b5a4de6.png",
     "apiVersion": 1,
     "fileHash": "sha256-f15b9c1e943f418eea5f2cfd9f5eefca3d175f255316c4ec3334e060a9c30ba1"
   },
@@ -2190,7 +2190,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/55c640d115796c0c1b8c.png",
     "apiVersion": 1,
     "fileHash": "sha256-540b6a66b052badcdb1a3fdcdb3363491ca9c709995579d9a3cdb3cbbadfd963"
   },
@@ -2212,7 +2212,7 @@
       "AnimeMovie",
       "OVA"
     ],
-    "iconUrl": "https://www.tranimeizle.live/favicon.ico",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/4240a8bca673853ffc78.png",
     "apiVersion": 1,
     "fileHash": "sha256-26083e697666be23cb0869e2157a2a2be54817457bc7a54ff0f41f61b338e8d9"
   },
@@ -2235,7 +2235,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/3a98798c5668de7f1eb1.png",
     "apiVersion": 1,
     "fileHash": "sha256-94a7bf747877cdbb040f0e63f81be48f9ddf03392f826089acb1d2dd70e5fefe"
   },
@@ -2256,7 +2256,7 @@
       "AudioBook",
       "Podcast"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/trseslikitap.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/422297b355f60673a8d0.png",
     "apiVersion": 1,
     "fileHash": "sha256-af39d42e8205a027bbd0e339e19a5edda3f2c7bf5564e4af74cf0aa106733a40"
   },
@@ -2277,7 +2277,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/trdrama.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/8ee5fa76646cc2b4d0b3.png",
     "apiVersion": 1,
     "fileHash": "sha256-0f612ac1bf7daf25b5654be85fafdeaa6de804d1a0b95108c2f598bcad547222"
   },
@@ -2299,7 +2299,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/3a4ee1bb7e791fee6015.png",
     "apiVersion": 1,
     "fileHash": "sha256-2acf68e2a88851fd1aa8adcd72227d2c40ca6e45405a26364694168dd0300407"
   },
@@ -2320,7 +2320,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/velarium.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/90ad3e2e9b4a94206804.png",
     "apiVersion": 1,
     "fileHash": "sha256-5a221b247e8b919774b87b6c910da32f8820dafcefc4f77919ef128b5858c0c1"
   },
@@ -2341,7 +2341,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/vibeshort.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/8394a15a379d23cc9ad9.png",
     "apiVersion": 1,
     "fileHash": "sha256-b59915f285421f328c63b0b6e75a53232600da89c65846c6c871848fc83ddf2e"
   },
@@ -2364,7 +2364,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=movies2watch.watch&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/d68fb63a0ac6971939e7.png",
     "apiVersion": 1,
     "fileHash": "sha256-fca0cfefa18cf0e9e03c0d220f66b61c8b194e22af78eb784e350104f71a548e"
   },
@@ -2387,7 +2387,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle3.xyz&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/64d4ebc8b1eecea909cd.png",
     "apiVersion": 1,
     "fileHash": "sha256-d9f1b031cecf5b9740ef530c679ab31308971bea21a1d4f90ea1f8e45c7449c8"
   },
@@ -2407,7 +2407,7 @@
     "tvTypes": [
       "Movie"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/b8f172a8d31eb2e5aeb9.png",
     "apiVersion": 1,
     "fileHash": "sha256-8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885",
     "hash": "8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885"
@@ -2429,7 +2429,7 @@
       "Movie",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioCinema/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/e075da28313c719e7245.png",
     "apiVersion": 1,
     "fileHash": "sha256-8cebd73efa1d56f367a8457b874ce8fa5bfc1a02d570e25c8861a13353bb6ced"
   },
@@ -2449,7 +2449,7 @@
     "tvTypes": [
       "Live"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/4a51f8c809b3c696e035.png",
     "apiVersion": 1,
     "fileHash": "sha256-5b0d766add191f9600cca0d348b3702583ff1d0b4ff09cc6cd476a872a6a28a0"
   },
@@ -2470,7 +2470,7 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/logo.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/39fb4cfdd3f1e03dc681.png",
     "apiVersion": 1,
     "fileHash": "sha256-83734ae25c622b8abe09773ba562bb6804c216b71aabfa27d0e19065e8c0b702"
   },
@@ -2492,7 +2492,7 @@
       "TvSeries",
       "Movie"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/wiospor.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/cae3d0cac3f530a1484c.png",
     "apiVersion": 1,
     "fileHash": "sha256-40e0cb4fa9f8963653dfd4bd08cdd317f29090777e648a8ca34deed54844fbf7"
   },
@@ -2515,7 +2515,7 @@
       "Anime",
       "Documentary"
     ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/0ac88ae9d1cbf1037fce.png",
     "apiVersion": 1,
     "fileHash": "sha256-226c51f50cbcce5b1e2c4c7c9188875841679b1edbd40cef31d29f89484257be"
   },
@@ -2529,7 +2529,7 @@
     "hash": "dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d",
     "url": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/packages/Anizium.cs3",
     "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
-    "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/bde0378437b05b44cff7.png",
     "tvTypes": [
       "Movie"
     ],
@@ -2557,8 +2557,8 @@
       "AsianDrama",
       "TvSeries"
     ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/main/assets/youku.png",
+    "iconUrl": "https://raw.githubusercontent.com/mehmetalin1970-bit/TurkSinema-Plus/main/assets/icons/5188e95c8e1924cf7875.png",
     "apiVersion": 1,
     "fileHash": "sha256-764870b983df49ee5e7dd31a806da6bb65381ca224a8ea5336c00e813d3fbf0c"
   }
-]
+]\n
