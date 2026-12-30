@@ -31,3 +31,19 @@ Provider website URLs used by plugins are intentionally retained. They are the a
 - 118 repository URLs point to this repository.
 - All declared icon URLs point to this repository.
 - All 108 referenced icon files exist in the repository.
+
+## Follow-up: four embedded website references
+
+The four affected packages were investigated further:
+
+- `GreatDrama.cs3`
+- `HiDrama.cs3`
+- `OiDrama.cs3`
+- `WioShort.cs3`
+
+The public upstream locations checked contain compiled `.cs3` packages, manifests, assets, and documentation, but no corresponding Kotlin/Java source files or build project for these four plugins. The related `WioDrama` repository also contains compiled packages rather than source code.
+
+Because the purpose of the embedded `wiojelt.github.io` reference cannot be established from the available source material, no binary patch was applied. Blindly replacing a URL inside a compiled archive could corrupt the plugin or change runtime behavior.
+
+**Safe next step:** obtain the original source/build project from its author, or reverse-engineer each package in a controlled environment and verify its behavior before rebuilding. Until then, the existing working package files remain unchanged.
+
