@@ -64,39 +64,35 @@ jobs:
                   cache[source] = 'assets/icons/' + target.name
               plugin['iconUrl'] = base + cache[source]
 
-          manifest_path.write_text(json.dumps(plugins, ensure_ascii=False, indent=2) + '\\n', encoding='utf-8')
+          manifest_path.write_text(json.dumps(plugins, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
-          # Inspect compiled plugin archives for hard-coded references to the upstream repository.
           findings = []
           for package in sorted((root / 'packages').glob('*.cs3')):
-              blobs = []
-              raw = package.read_bytes()
-              blobs.append(raw)
+              blobs = [package.read_bytes()]
               try:
-                  with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+                  with zipfile.ZipFile(io.BytesIO(blobs[0])) as archive:
                       for item in archive.infolist():
                           if not item.is_dir() and item.file_size <= 16 * 1024 * 1024:
-                              try: blobs.append(archive.read(item.filename))
-                              except Exception: pass
+                              try:
+                                  blobs.append(archive.read(item.filename))
+                              except Exception:
+                                  pass
               except zipfile.BadZipFile:
                   pass
-              text = b'\\n'.join(blobs).decode('utf-8', errors='ignore')
-              matches = sorted(set(re.findall(r'https?://[^\\s\\\"\'<>]+', text, flags=re.I)))
+              content_text = b'\n'.join(blobs).decode('utf-8', errors='ignore')
+              matches = sorted(set(re.findall(r'https?://[^\s\"\'<>]+', content_text, flags=re.I)))
               upstream = [u for u in matches if re.search(r'Wiojelt|TurkSinema', u, flags=re.I)]
               if upstream:
                   findings.append({'package':package.name, 'urls':upstream[:30]})
 
           lines = [
-              '# Dependency audit',
-              '',
-              'Generated automatically by the repository asset-vendor workflow.',
-              '',
+              '# Dependency audit', '',
+              'Generated automatically by the repository asset-vendor workflow.', '',
               f'- Plugins in manifest: {len(plugins)}',
               f'- Unique icon sources vendored: {len(cache)}',
               f'- Icon download/conversion failures (replaced with local placeholder PNG): {len(failures)}',
               f'- Compiled packages containing detectable upstream repository URLs: {len(findings)}',
-              '',
-              '## Icon fallbacks',
+              '', '## Icon fallbacks'
           ]
           lines += [f"- {x['plugin']}: {x['url']} ({x['error']})" for x in failures] or ['- None']
           lines += ['', '## Upstream references found inside compiled packages']
@@ -104,7 +100,7 @@ jobs:
               lines.append(f"- **{item['package']}**")
               lines += [f'  - {url}' for url in item['urls']]
           lines += ['', 'Note: binary scanning detects only readable strings; obfuscated or dynamically constructed URLs may not be detectable. Provider website URLs are intentionally retained because they are the content sources used by plugins.']
-          (root / 'DEPENDENCY_AUDIT.md').write_text('\\n'.join(lines) + '\\n', encoding='utf-8')
+          (root / 'DEPENDENCY_AUDIT.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
           PY
       - name: Commit vendored assets
         run: |
